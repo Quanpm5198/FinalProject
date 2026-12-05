@@ -1,4 +1,5 @@
-
+## Video 
+https://drive.google.com/file/d/19HCC6jQVAJoZoY9aTZhguB0Crhaqtavj/view?usp=drive_link
 ## Project Description
  Wordle is a beginner-friendly C++ word-guessing game where players try to uncover a secret 5-letter word within 6 attempts.
 The objective is to guess the hidden dictionary word using color-coded letter clues after each guess.
